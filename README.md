@@ -3,7 +3,7 @@
 React (Vite) + Node.js (Express) + SQL (SQLite) + график прогресса (Recharts).
 
 ## Запуск
-Нужен Node.js 18+.
+Нужен Node.js 
 
     npm install
     npm run install:all
